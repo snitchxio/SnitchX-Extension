@@ -53,7 +53,7 @@
 
 ## Security & permissions
 
-This extension is **strictly read-only** and shipped completely unminified in every release ZIP so anyone can audit every file (`manifest.json`, `background.js`, `content.js`, `inline.js`, `page-bridge.js`, and `hud/*`) before loading it.
+This extension is **strictly read-only** and completely unminified — inspect every line directly in [`extension/`](./extension) on GitHub or inside the release ZIP before loading it.
 
 **What the extension NEVER does:**
 - Never connects to Phantom, Solflare, Backpack, or any wallet provider.

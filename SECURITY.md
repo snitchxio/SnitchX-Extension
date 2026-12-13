@@ -2,7 +2,7 @@
 
 ## Architecture & Read-Only Guarantees
 
-The **snitchx** Chrome extension is distributed as unminified source in every release archive so any user can inspect every file (`manifest.json`, `background.js`, `content.js`, `inline.js`, `page-bridge.js`, `hud/*`) before loading it into Chrome.
+The **snitchx** Chrome extension is distributed as unminified source in [`extension/`](./extension) and in every release archive so any user can inspect every file (`manifest.json`, `background.js`, `content.js`, `inline.js`, `page-bridge.js`, `hud/*`) before loading it into Chrome.
 
 Key security invariants:
 

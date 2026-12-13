@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="snitchx Chrome extension">
+  <defs>
+    <linearGradient id="bg-base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C1746"/>
+      <stop offset="52%" stop-color="#08102F"/>
+      <stop offset="100%" stop-color="#04081B"/>
+    </linearGradient>
+    <radialGradient id="light-twilight" cx="24%" cy="18%" r="62%">
+      <stop offset="0%" stop-color="#1A388A" stop-opacity="0.88"/>
+      <stop offset="48%" stop-color="#0F2054" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#04081B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="light-cobalt" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#2B5CFF" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#163492" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#04081B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16286E" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0B143B" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="hold-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27B988"/>
+      <stop offset="100%" stop-color="#6CE4B7"/>
+    </linearGradient>
+    <linearGradient id="cobalt-btn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2B5CFF"/>
+      <stop offset="100%" stop-color="#4774FF"/>
+    </linearGradient>
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="1280" height="360" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Twilight ground matching snitchx.io & HUD -->
+    <rect width="1280" height="360" fill="url(#bg-base)"/>
+    <rect width="1280" height="360" fill="url(#light-twilight)"/>
+    <rect width="1280" height="360" fill="url(#light-cobalt)"/>
+
+    <!-- Subtle hairline border -->
+    <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="17.25" fill="none" stroke="#A4C0FF" stroke-opacity="0.18" stroke-width="1.5"/>
+
+    <!-- Left column: Brand mark + headline + supported terminals -->
+    <g transform="translate(72, 66)">
+      <!-- Status pill -->
+      <rect x="0" y="0" width="222" height="28" rx="6" fill="#7D9DFF" fill-opacity="0.12" stroke="#A4C0FF" stroke-opacity="0.22"/>
+      <circle cx="16" cy="14" r="3.5" fill="#4774FF"/>
+      <text x="28" y="18.5" fill="#C9D6FF" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" letter-spacing="0.06em">CHROME EXTENSION · MV3</text>
+
+      <!-- Wordmark: snitch + cobalt X-mark -->
+      <text x="0" y="96" fill="#FFFFFF" font-family="Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="60" font-weight="600" letter-spacing="-0.03em">snitch</text>
+      <g transform="translate(184, 52) scale(1.68)">
+        <path d="M6.4 2.2 C8.1 1.0 10.4 1.3 11.7 3.0 L18.0 10.6 L24.3 3.0 C25.6 1.3 27.9 1.0 29.6 2.2 C31.4 3.5 31.7 5.9 30.4 7.6 L23.5 15.0 L30.4 22.4 C31.7 24.1 31.4 26.5 29.6 27.8 C27.9 29.0 25.6 28.7 24.3 27.0 L18.0 19.4 L11.7 27.0 C10.4 28.7 8.1 29.0 6.4 27.8 C4.6 26.5 4.3 24.1 5.6 22.4 L12.5 15.0 L5.6 7.6 C4.3 5.9 4.6 3.5 6.4 2.2 Z M18.0 11.2 A3.8 3.8 0 1 0 18.0 18.8 A3.8 3.8 0 1 0 18.0 11.2 Z" fill="#4774FF" fill-rule="evenodd"/>
+      </g>
+
+      <!-- Tagline -->
+      <text x="2" y="140" fill="#D6E2FA" fill-opacity="0.88" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="400">See who launched the coin you're looking at.</text>
+      <text x="2" y="168" fill="#CEDAF5" fill-opacity="0.64" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="400">Launcher attribution, insider wallets, live exit alerts, and KOL labels — read-only.</text>
+
+      <!-- Supported terminal pills -->
+      <g transform="translate(0, 196)">
+        <rect x="0" y="0" width="84" height="30" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#A4C0FF" stroke-opacity="0.16"/>
+        <text x="42" y="19.5" text-anchor="middle" fill="#E6EEFF" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">Axiom</text>
+
+        <rect x="94" y="0" width="96" height="30" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#A4C0FF" stroke-opacity="0.16"/>
+        <text x="142" y="19.5" text-anchor="middle" fill="#E6EEFF" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">Terminal</text>
+
+        <rect x="200" y="0" width="88" height="30" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#A4C0FF" stroke-opacity="0.16"/>
+        <text x="244" y="19.5" text-anchor="middle" fill="#E6EEFF" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">Photon</text>
+
+        <rect x="298" y="0" width="98" height="30" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#A4C0FF" stroke-opacity="0.16"/>
+        <text x="347" y="19.5" text-anchor="middle" fill="#E6EEFF" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">pump.fun</text>
+      </g>
+    </g>
+
+    <!-- Right column: Minimal HUD verdict card preview -->
+    <g transform="translate(790, 52)">
+      <rect x="0" y="0" width="420" height="256" rx="12" fill="url(#card-bg)" stroke="#A4C0FF" stroke-opacity="0.22" stroke-width="1.2"/>
+
+      <!-- HUD top bar -->
+      <text x="20" y="30" fill="#FFFFFF" font-family="Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="-0.02em">snitch</text>
+      <g transform="translate(62, 19) scale(0.45)">
+        <path d="M6.4 2.2 C8.1 1.0 10.4 1.3 11.7 3.0 L18.0 10.6 L24.3 3.0 C25.6 1.3 27.9 1.0 29.6 2.2 C31.4 3.5 31.7 5.9 30.4 7.6 L23.5 15.0 L30.4 22.4 C31.7 24.1 31.4 26.5 29.6 27.8 C27.9 29.0 25.6 28.7 24.3 27.0 L18.0 19.4 L11.7 27.0 C10.4 28.7 8.1 29.0 6.4 27.8 C4.6 26.5 4.3 24.1 5.6 22.4 L12.5 15.0 L5.6 7.6 C4.3 5.9 4.6 3.5 6.4 2.2 Z M18.0 11.2 A3.8 3.8 0 1 0 18.0 18.8 A3.8 3.8 0 1 0 18.0 11.2 Z" fill="#4774FF" fill-rule="evenodd"/>
+      </g>
+      <!-- Live signal bars -->
+      <rect x="330" y="24" width="3" height="4" rx="0.5" fill="#7D9DFF"/>
+      <rect x="335" y="21" width="3" height="7" rx="0.5" fill="#7D9DFF"/>
+      <rect x="340" y="18" width="3" height="10" rx="0.5" fill="#7D9DFF"/>
+      <text x="350" y="28" fill="#D6E2FA" fill-opacity="0.82" font-family="'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="500">Live</text>
+      <line x1="0" y1="44" x2="420" y2="44" stroke="#A4C0FF" stroke-opacity="0.14"/>
+
+      <!-- Verdict card body -->
+      <g transform="translate(20, 62)">
+        <!-- Launcher dots + title -->
+        <circle cx="8" cy="11" r="2.6" fill="#FFFFFF"/>
+        <circle cx="17" cy="11" r="2.6" fill="#FFFFFF"/>
+        <circle cx="12.5" cy="6.5" r="2.6" fill="#FFFFFF"/>
+        <circle cx="12.5" cy="15.5" r="2.6" fill="#FFFFFF"/>
+        <text x="30" y="17" fill="#FFFFFF" font-family="Sora, -apple-system, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.02em">Proxima</text>
+        <text x="122" y="16" fill="#CEDAF5" fill-opacity="0.65" font-family="'IBM Plex Sans', sans-serif" font-size="12.5">· 4 wallets</text>
+
+        <text x="380" y="16" text-anchor="end" fill="#72E8BC" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="500">3 holding · 1 out</text>
+
+        <!-- 3 KPI columns -->
+        <g transform="translate(0, 40)">
+          <text x="0" y="12" fill="#CEDAF5" fill-opacity="0.58" font-family="'IBM Plex Sans', sans-serif" font-size="10" letter-spacing="0.08em">HOLDING NOW</text>
+          <text x="0" y="34" fill="#36D399" font-family="Sora, -apple-system, sans-serif" font-size="19" font-weight="600">11.4%</text>
+          <text x="0" y="51" fill="#D6E2FA" fill-opacity="0.72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">4.12 SOL</text>
+
+          <text x="132" y="12" fill="#CEDAF5" fill-opacity="0.58" font-family="'IBM Plex Sans', sans-serif" font-size="10" letter-spacing="0.08em">BUNDLE BOUGHT</text>
+          <text x="132" y="34" fill="#FFFFFF" font-family="Sora, -apple-system, sans-serif" font-size="19" font-weight="600">19.4%</text>
+          <text x="132" y="51" fill="#D6E2FA" fill-opacity="0.72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">6.84 SOL</text>
+
+          <text x="276" y="12" fill="#CEDAF5" fill-opacity="0.58" font-family="'IBM Plex Sans', sans-serif" font-size="10" letter-spacing="0.08em">SOLD / OUT</text>
+          <text x="276" y="34" fill="#FF5C6C" font-family="Sora, -apple-system, sans-serif" font-size="19" font-weight="600">8.0%</text>
+          <text x="276" y="51" fill="#D6E2FA" fill-opacity="0.72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">3.65 SOL</text>
+        </g>
+
+        <!-- Holding vs sold progress bar -->
+        <rect x="0" y="108" width="380" height="5" rx="2.5" fill="#FF5C6C" fill-opacity="0.72"/>
+        <rect x="0" y="108" width="224" height="5" rx="2.5" fill="url(#hold-bar)"/>
+
+        <!-- Footer chips -->
+        <g transform="translate(0, 128)">
+          <rect x="0" y="0" width="96" height="22" rx="4" fill="#F5B951" fill-opacity="0.12" stroke="#F5B951" stroke-opacity="0.34"/>
+          <text x="48" y="14.5" text-anchor="middle" fill="#F5B951" font-family="'IBM Plex Sans', sans-serif" font-size="10.5" font-weight="500">Aged wallets</text>
+
+          <rect x="104" y="0" width="108" height="22" rx="4" fill="#7D9DFF" fill-opacity="0.14" stroke="#A4C0FF" stroke-opacity="0.22"/>
+          <text x="158" y="14.5" text-anchor="middle" fill="#C9D6FF" font-family="'IBM Plex Sans', sans-serif" font-size="10.5" font-weight="500">Repeat cluster</text>
+
+          <rect x="292" y="0" width="88" height="22" rx="4" fill="url(#cobalt-btn)"/>
+          <text x="336" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="'IBM Plex Sans', sans-serif" font-size="10.5" font-weight="500">Send to Axiom</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

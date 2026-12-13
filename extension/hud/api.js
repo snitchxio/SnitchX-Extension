@@ -32,7 +32,7 @@ const KOL_SHARED_TTL_MS = 600_000;
 const MAX_SHARED_KOLS = 2_500;
 const LIGHT_SHARED_TTL_MS = 20_000;
 const MAX_SHARED_LIGHT = 120;
-const CLIENT_VERSION = "0.1.0";
+const CLIENT_VERSION = "0.1.1";
 const CLIENT_HEADER = `extension/${CLIENT_VERSION}`;
 
 const store = chrome.storage.local;

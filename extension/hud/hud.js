@@ -11,7 +11,7 @@
 import * as api from "./api.js";
 import { createAutoUnlockGate, grantLeftAfterFastPaint } from "./auto-unlock.js";
 import { createLive } from "./live.js";
-import { SITE_URL } from "./config.js";
+import { SITE_URL, APP_URL } from "./config.js";
 import {
   I, esc, XM, WM, bm, solMark, sig, meter, launcherMark, venueMark, termMark, sourceMark, roleEl, folderMark,
   LAUNCHERS, COVERAGE, CONFIDENCE, FLAGS, LAUNCH_PLATFORM_FLAGS, SOURCES, WALLET_STATE, WALLET_FOLDERS, WALLET_GROUP_ORDER,
@@ -64,9 +64,9 @@ const B58 = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
 const TERMINALS = { "axiom.trade": "Axiom", "trade.padre.gg": "Terminal", "photon-sol.tinyastro.io": "Photon", "pump.fun": "pump.fun" };
 const LINKS = {
   pricing: `${SITE_URL}/pricing/`,
-  account: `${SITE_URL}/account`,
-  referrals: `${SITE_URL}/account/referrals`,
-  kols: `${SITE_URL}/workspace/kols`,
+  account: `${APP_URL}/account`,
+  referrals: `${APP_URL}/account/referrals`,
+  kols: `${APP_URL}/workspace/kols`,
   token: (m) => `https://solscan.io/token/${m}`,
   wallet: (a) => `https://solscan.io/account/${a}`,
 };
@@ -400,7 +400,7 @@ const AUTH_ERRORS = {
   otp_expired: "That code expired. Send a new one.",
   otp_max_attempts: "Too many tries on this code. Send a new one.",
   otp_resend_cooldown: "Wait a moment before sending another code.",
-  device_limit_reached: "Every browser slot on your plan is in use. Remove one in your account on snitchx.io, then sign in here.",
+  device_limit_reached: "Every browser slot on your plan is in use. Remove one in your account on app.snitchx.io, then sign in here.",
   device_swap_cooldown: "You removed a browser recently. Its slot frees up 24 hours after removing it.",
   invite_required: "snitchx is invite-only right now. Add your invite code.",
   invite_not_found: "We don't know that invite code. Check it and try again.",
@@ -411,9 +411,9 @@ const AUTH_ERRORS = {
   invite_email_restricted: "That invite is for a different email address.",
   invite_domain_restricted: "That invite is for a different email domain.",
   invite_subnet_limit: "Too many sign-ups from this network with that invite.",
-  turnstile_failed: "We need a quick human check first. Sign in once on snitchx.io, then try here again.",
-  invalid_or_expired_handoff: "That pairing code is invalid or expired. Generate a fresh one on snitchx.io.",
-  invalid_pkce_verifier: "That pairing code could not be verified. Generate a fresh one on snitchx.io.",
+  turnstile_failed: "We need a quick human check first. Sign in once on app.snitchx.io, then try here again.",
+  invalid_or_expired_handoff: "That pairing code is invalid or expired. Generate a fresh one on app.snitchx.io.",
+  invalid_pkce_verifier: "That pairing code could not be verified. Generate a fresh one on app.snitchx.io.",
   rate_limited: "Too many tries. Wait a minute and try again.",
   account_suspended: "This account is suspended.",
   invalid_request: "Check the email address and try again.",
@@ -3351,7 +3351,7 @@ async function pairWithCode(rawCode) {
   const a = S.auth;
   const code = (rawCode ?? document.getElementById("pair")?.value ?? a.pairCode).trim();
   if (!/^sxh_[A-Za-z0-9_-]{32,64}$/.test(code)) {
-    a.error = "Paste a valid sxh_ pairing code from snitchx.io.";
+    a.error = "Paste a valid sxh_ pairing code from app.snitchx.io.";
     render();
     return;
   }

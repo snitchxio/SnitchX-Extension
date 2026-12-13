@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://snitchx.io">
-    <img src="./assets/banner.svg" alt="snitchx Chrome extension" width="100%" />
+    <img src="./assets/banner.png" alt="SnitchX Extension" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/snitchxio/extension/releases/latest"><img src="https://img.shields.io/badge/release-v0.1.0-2B5CFF?style=flat-square&labelColor=0C1746" alt="Release v0.1.0" /></a>
+  <a href="https://github.com/snitchxio/extension/releases/latest"><img src="https://img.shields.io/badge/release-v0.1.1-2B5CFF?style=flat-square&labelColor=0C1746" alt="Release v0.1.1" /></a>
   <img src="https://img.shields.io/badge/chrome-MV3%20(116%2B)-16286E?style=flat-square&labelColor=08102F" alt="Chrome MV3" />
   <img src="https://img.shields.io/badge/mode-read--only-36D399?style=flat-square&labelColor=08102F" alt="Read-Only" />
   <a href="https://snitchx.io"><img src="https://img.shields.io/badge/web-snitchx.io-4774FF?style=flat-square&labelColor=0C1746" alt="snitchx.io" /></a>
@@ -21,7 +21,7 @@
 
 ## Install in Chrome (60 seconds)
 
-1. Download **`snitchx-extension-v0.1.0.zip`** from the **[Latest Release](https://github.com/snitchxio/extension/releases/latest)** and extract it into a folder you keep (e.g. `Documents/snitchx-extension`).
+1. Download **`snitchx-extension-v0.1.1.zip`** from the **[Latest Release](https://github.com/snitchxio/extension/releases/latest)** and extract it into a folder you keep (e.g. `Documents/snitchx-extension`).
 2. Open **`chrome://extensions`** in Chrome, Brave, Arc, or Edge.
 3. Turn on **Developer mode** (top right), click **Load unpacked**, and select the extracted folder (the one containing `manifest.json`).
 4. Pin **snitchx** to your toolbar and press **`Alt + Shift + X`** (or click the icon) on any supported terminal.
@@ -81,15 +81,15 @@ Every release publishes a `.sha256` checksum alongside the ZIP archive.
 
 **macOS / Linux:**
 ```bash
-shasum -a 256 snitchx-extension-v0.1.0.zip
+shasum -a 256 snitchx-extension-v0.1.1.zip
 ```
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\snitchx-extension-v0.1.0.zip -Algorithm SHA256
+Get-FileHash .\snitchx-extension-v0.1.1.zip -Algorithm SHA256
 ```
 
-Compare the output against `snitchx-extension-v0.1.0.zip.sha256` on the release page.
+Compare the output against `snitchx-extension-v0.1.1.zip.sha256` on the release page.
 
 ---
 

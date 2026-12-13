@@ -1,6 +1,11 @@
 # Changelog
 
-All notable changes to the **snitchx** Chrome extension are documented here.
+All notable changes to the **SnitchX Extension** are documented here.
+
+## v0.1.1 — Updated Branding & Chrome Web Store Packaging
+
+- Updated extension title to **SnitchX Extension** (`SnitchX`) and refreshed all icon sizes (`16 / 32 / 48 / 128px`) with the SnitchX ASCII twilight + periwinkle X-mark branding.
+- Updated `APP_URL` routing (`https://app.snitchx.io`) and Chrome Web Store root ZIP packaging.
 
 ## v0.1.0 — Initial Public Release
 
